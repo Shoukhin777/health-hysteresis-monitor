@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Replay health-check observations to study failure and recovery thresholds without reacting to every brief fluctuation.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Timestamped success/failure observations and thresholds |
+| Output | Health-state replay and transitions |
+| Limits | No live probing, wall-clock monitoring or failover. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py samples.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#HealthCheck #Hysteresis #Monitoring #Python #Resilience #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Offline health-state replay with consecutive success/failure thresholds and stale-sample handling.
 
 ## Usage (Python 3.10+)
